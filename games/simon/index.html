@@ -1,0 +1,7 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Simon Says</title><link rel="stylesheet" href="../game.css"><style>
+#pad{display:grid;grid-template-columns:1fr 1fr;gap:12px;width:min(340px,80vw);aspect-ratio:1}
+#pad div{border-radius:20px;opacity:.35;cursor:pointer;transition:opacity .1s}#pad div.lit{opacity:1;box-shadow:0 0 30px currentColor}
+</style></head><body><h1>Simon Says</h1><div class="hud">Round <b id="r">0</b> Best <b id="b">0</b></div>
+<div id="pad"><div style="background:#22c55e;color:#22c55e"></div><div style="background:#ef4444;color:#ef4444"></div><div style="background:#facc15;color:#facc15"></div><div style="background:#3b82f6;color:#3b82f6"></div></div>
+<button id="go">Start</button><div class="msg" id="msg">Watch the pattern, then repeat it.</div><script src="game.js"></script></body></html>

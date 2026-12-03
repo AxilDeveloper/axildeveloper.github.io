@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bruern Gaming Hub</title>
+<meta name="description" content="Bruern Gaming Hub: free, open-source browser games.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="#"><span class="mark">B</span>Bruern <b>Gaming Hub</b></a>
+  <div class="search">
+    <input id="q" type="search" placeholder="Search games…  (press / )" autocomplete="off" aria-label="Search games">
+  </div>
+</header>
+
+<main id="home">
+  <section class="hero">
+    <h1>Bruern <span>Gaming Hub</span></h1>
+    <p><span id="count"></span> free and open-source games. No downloads, no sign-up.</p>
+  </section>
+  <nav id="cats" class="cats" aria-label="Categories"></nav>
+  <section id="grid" class="grid" aria-live="polite"></section>
+  <p id="empty" class="empty" hidden>No games match that search.</p>
+</main>
+
+<section id="player" class="player" hidden>
+  <div class="bar">
+    <button id="back" class="btn">← Back</button>
+    <h2 id="ptitle"></h2>
+    <div class="actions">
+      <a id="newtab" class="btn" target="_blank" rel="noopener">Open in new tab ↗</a>
+      <button id="fs" class="btn">Fullscreen ⛶</button>
+    </div>
+  </div>
+  <div class="stage"><iframe id="frame" title="Game" allow="fullscreen; autoplay; gamepad" allowfullscreen></iframe>
+    <div id="notice" class="notice" hidden></div></div>
+</section>
+
+<footer class="foot">© <span id="yr"></span> Bruern Gaming Hub · Games belong to their original authors and are free to play.</footer>
+<script src="games.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

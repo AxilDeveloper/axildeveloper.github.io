@@ -1,0 +1,8 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Word Guess</title><link rel="stylesheet" href="../game.css"><style>
+#g{display:grid;grid-template-rows:repeat(6,1fr);gap:6px}.r{display:grid;grid-template-columns:repeat(5,52px);gap:6px}
+.t{height:52px;border:2px solid #1d4a30;display:grid;place-items:center;font-size:1.6rem;font-weight:800;border-radius:6px;text-transform:uppercase}
+.t.f{border-color:#7f9c89}.ok{background:#16a34a;border-color:#16a34a}.near{background:#ca8a04;border-color:#ca8a04}.no{background:#1a2a20;border-color:#1a2a20}
+#kb{display:flex;flex-direction:column;gap:6px;align-items:center}#kb div{display:flex;gap:5px}#kb button{background:#1e3a2a;padding:.7rem .55rem;min-width:34px;font-weight:700}
+#kb button.ok{background:#16a34a}#kb button.near{background:#ca8a04}#kb button.no{background:#08110b;color:#666}
+</style></head><body><h1>Word Guess</h1><div class="msg" id="msg">Guess the 5-letter word in 6 tries.</div><div id="g"></div><div id="kb"></div><button id="n" hidden>New word</button><script src="game.js"></script></body></html>

@@ -1,0 +1,9 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Minesweeper</title><link rel="stylesheet" href="../game.css"><style>
+#b{display:grid;gap:2px;background:#163322;padding:4px;border-radius:8px}
+#b div{width:28px;height:28px;display:grid;place-items:center;background:#1d4a30;border-radius:4px;cursor:pointer;font-weight:700;font-size:14px}
+#b div.o{background:#0a140d;cursor:default}#b div.x{background:#ef4444}
+select{background:#0f1f15;color:#fff;border:1px solid #1d4a30;border-radius:8px;padding:.45rem;font:inherit}
+</style></head><body><h1>Minesweeper</h1><div class="hud">Mines <b id="m">0</b> Time <b id="t">0</b></div>
+<div><select id="lvl"><option value="9,9,10">Easy</option><option value="16,16,40">Medium</option><option value="16,24,70">Hard</option></select> <button id="n">New game</button></div>
+<div id="b"></div><div class="msg" id="msg">Click to reveal, right-click (or long-press) to flag.</div><script src="game.js"></script></body></html>

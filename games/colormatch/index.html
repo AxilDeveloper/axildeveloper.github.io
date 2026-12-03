@@ -1,0 +1,8 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ColorMatch</title><link rel="stylesheet" href="../game.css"><style>
+#word{font-size:clamp(3rem,12vw,5rem);font-weight:900;letter-spacing:2px;min-height:1.3em}
+#bar{width:min(360px,80vw);height:10px;background:#163322;border-radius:9px;overflow:hidden}#fill{height:100%;background:#4ade80;width:100%}
+.row{display:flex;gap:1rem}.row button{font-size:1.2rem;padding:.8rem 1.6rem}
+</style></head><body><h1>ColorMatch</h1><div class="hud">Score <b id="s">0</b> Best <b id="b">0</b></div><div class="msg">Does the <u>meaning</u> of the word match the <u>colour</u> it's written in?</div>
+<div id="word">READY?</div><div id="bar"><div id="fill"></div></div>
+<div class="row"><button id="no" style="background:#ef4444">✗ No (←)</button><button id="yes" style="background:#22c55e">✓ Yes (→)</button></div><button id="go">Start</button><script src="game.js"></script></body></html>
